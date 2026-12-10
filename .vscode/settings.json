@@ -1,0 +1,3 @@
+{
+    "python.analysis.extraPaths": ["project-1/src"]
+}

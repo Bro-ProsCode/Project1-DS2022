@@ -1,0 +1,16 @@
+# Virtual environment (huge, and rebuilt by uv sync)
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Test cache
+.pytest_cache/
+
+# Secrets (if you ever add a database for extra credit)
+.env
+
+# OS junk
+.DS_Store
+Thumbs.db
