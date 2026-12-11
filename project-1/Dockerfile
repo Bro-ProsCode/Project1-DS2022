@@ -13,9 +13,10 @@ COPY uv.lock /app/
 # Install dependencies (but not your project yet)
 RUN uv sync --frozen --no-install-project
 
-# Copy your code and tests
+# Copy your code, tests, and the sample data
 COPY src/ /app/src/
 COPY tests/ /app/tests/
+COPY data/ /app/data/
 COPY README.md /app/
 
 # Install your project itself
